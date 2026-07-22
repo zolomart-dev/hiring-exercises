@@ -25,21 +25,20 @@ We know that the technical hiring processes in our industry are generally broken
 ## General Instructions
 
 1. Choose an exercise directory that matches your primary domain. This is the area in which you feel the most comfortable and have the highest degree of mastery
-
    - [frontend](frontend/README.md)
    - [backend](backend/README.md)
    - [data](data/README.md)
    - [ai](ai/README.md)
    - [devops](devops/README.md)
+   - [integration](integration/README.md)
 
-2. Read the `README.md` file in the matching directory. Be sure to read the instructions carefully and ask any clarifying questions either via [dev@zolomart.co](dev@zolomart.co)
+2. Read the `README.md` file in the matching directory. Be sure to read the instructions carefully and ask any clarifying questions either via [wilson@zolomart.co](wilson@zolomart.co)
 
 3. Create a new **private/public repository** for your exercise (We recommend private repo to preserve your anonymity so it's not obvious you are looking for a new tole.)
 
 4. Complete as much of the exercise as you can in 3 hours or less. Unless otherwise specified in the `README.md` document, you can use any language, framework, or toolchain you wish, although ideally this would be Nodejs, Javascript (ReactJS), and SQL (purely because those are the languages we use to build Welcome and will be the most familiar with)
 
 5. Be sure to include the following in your submission
-
    - a `README.md` with the following information
      - **A few screenshots of the finished product**. Show off that work! 📸
      - The exercise you choose and why
