@@ -29,7 +29,7 @@ We know that the technical hiring processes in our industry are generally broken
    - [backend](backend/README.md)
    - [data](data/README.md)
    - [ai](ai/README.md)
-   - [devops](devops/README.md)
+   - [platform](platform/README.md)
    - [integration](integration/README.md)
 
 2. Read the `README.md` file in the matching directory. Be sure to read the instructions carefully and ask any clarifying questions either via [wilson@zolomart.co](wilson@zolomart.co)
