@@ -1,7 +1,7 @@
 # Welcome Integration-focused Product Exercise
 
 ```
-TIMEBOX:    3-4 hours max. We mean it! Set a timer and hard-stop at 4 hours ⏱
+TIMEBOX:    2 days max. We mean it! ⏱
 LANGUAGES:  TypeScript, Go
 RUNTIMES:   NodeJS, Deno, Bun, or Go
 FRAMEWORKS: Express, Koa, Nestjs, Hono, net/http, Gin, Echo, ...
